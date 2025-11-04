@@ -1,0 +1,111 @@
+
+/* ejercicio con CSS */
+    body {
+        background-color:#bda383;
+    
+    }
+    h1{
+        font-family: Arial, sans-serif;
+        font-size: 80px;
+        text-align: center;
+        color: #483012;
+        border: 5px solid #faf8f3;
+        padding: 1px;
+
+
+
+    }
+    h2{
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 36px;
+        text-align: center;
+        color: #96230f;
+        font-style:italic;
+
+    }
+     h3, h4 {
+        color: #423505;
+        text-align: center;
+        font-style:italic;
+    }
+    h5 {
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-size: 25px;
+        text-align: center;
+        color: #1b1003 ;
+        font-style:unset;
+    }
+    p {
+    font-size: 24px;
+    color: #5c3608;
+    text-align: justify;
+    border: 2px solid #faf8f3;
+    padding: 40px;
+    }
+     
+/* display: block; → convierte la imagen en un elemento de bloque (por defecto es inline)
+   margin-left: auto; y margin-right: auto; → ajustan automáticamente los márgenes para centrar la imagen horizontalmente */
+    img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 500px; 
+    border-radius: 30px;
+    border: 3px solid #eff6f0;
+    }
+    
+
+    .menu {   /*Clase*/
+
+    display: flex; /*sirve para alinear, ordenar y distribuir espacio entre elementos 
+    en una sola dirección: horizontal o vertical*/
+    flex-direction:row;/* Centra horizontalmente */
+    gap: 30px; /*distancia entre botón*/
+    }
+    
+    button {
+    background-color: #e8d9cbef;
+    color: rgb(5, 5, 5);
+    border:#96230f;
+    padding: 10px 30px; /* Tamaño de los botones*/
+    font-size: 20px;
+    border-radius: 40px; /* redondeado los bordes*/
+    cursor:pointer; /* Icono cuando se pasa por encima del boton*/
+    box-shadow: 0 4px #4d3609; /* 0 → significa que la sombra no se mueve hacia la 
+                                   izquierda ni derecha. 5px → desplazamiento vertical y 
+                                   significa que la sombra está 5 píxeles debajo del 
+                                   elemento. Un valor negativo la pondría arriba.*/
+    transition: background-color 1.4s, transform 0.2s;
+    }
+
+    button:hover {  /*Pseudo-clase*/
+    background-color: #715524;
+    transform: scale(1.3);
+    color: rgb(252, 253, 253);
+    }
+
+    button:active {
+    background-color: #1f618d;
+    
+    }
+    
+    .libr {
+            font-size: 30px;
+            background-color: lightblue; /* Color de fondo */
+            width: 300px;           /* Ancho de la caja */
+            height: 400px;          /* Alto de la caja */
+            border-radius: 10px;    /* Bordes redondeados */
+            padding-left: 20px;          /* Espacio interno */
+            padding-top: 10px;
+            margin-left: auto;      /* Espacio externo y centrado horizontal */
+            margin-right: auto;
+            text-align: center;     /* Centrar el texto dentro */
+            font-family: Arial, sans-serif;
+            
+        }
+        span {
+            background-color:#4d3609;
+            padding: 20px;
+            display:inline-block;
+        }
+    
